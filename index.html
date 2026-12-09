@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Fletcher Dares - Software Engineering Student</title>
+    <title>Fletcher Dares - Senior Software Engineer at Shopify</title>
     <link rel="icon" type="image/png" href="me.png">
     <link rel="stylesheet" href="styles.css">
 </head>
@@ -14,7 +14,7 @@
             <div class="profile-section">
                 <img src="me.png" alt="Fletcher Dares" class="profile-photo" id="profilePhoto">
                 <h1>Fletcher Dares</h1>
-                <p class="title">Software Engineering Student</p>
+                <p class="title">Senior Software Engineer<br>@ Shopify</p>
                 <p class="institution">University of Waterloo</p>
             </div>
 
@@ -22,13 +22,13 @@
                 <a href="#home" class="nav-link active">Home</a>
                 <a href="#education" class="nav-link">Education</a>
                 <a href="#experience" class="nav-link">Experience</a>
-                <a href="#projects" class="nav-link">Projects</a>
                 <a href="#contact" class="nav-link">Contact</a>
             </nav>
 
             <div class="links-section">
                 <a href="mailto:fletcher.dares@gmail.com" class="external-link">Email</a>
                 <a href="https://github.com/FletcherDares" target="_blank" class="external-link">GitHub</a>
+                <a href="https://www.linkedin.com/in/fletcher-dares/" target="_blank" class="external-link">LinkedIn</a>
             </div>
         </aside>
 
@@ -37,15 +37,15 @@
             <!-- Home Section -->
             <section id="home" class="content-section active">
                 <h2>About Me</h2>
-                <p>I am a Software Engineering student at the University of Waterloo with an interest in system optimization and database development.</p>
+                <p>I am a Senior Software Engineer at Shopify. I work on performance and scale, here's something cool I worked on recently: <a href="https://shopify.engineering/rust" target="_blank">https://shopify.engineering/rust</a></p>
                 <p>I originally made this website when I was 10 and have kept the same style since (: </p>
                 
                 <div class="highlights">
                     <h3>Highlights</h3>
                     <ul>
-                        <li>Software Engineering Intern at Shopify, on the performance and optimization team</li>
-                        <li>History in Finance and Accounting</li>
-                        <li>Founder of Dares Consulting, delivering web development projects</li>
+                        <li>I helped rewrite one of Shopify's largest services in Rust (<a href="https://shopify.engineering/rust" target="_blank">link</a>)</li>
+                        <li>I worked on some interesting Ruby performance bugs and attended RubyKaigi 2026 (<a href="https://github.com/ruby/ruby/pulls?q=is%3Apr+state%3Aclosed+author%3AFletcherDares" target="_blank">link</a>)</li>
+                        <li>A diploma in Business Administration and Accounting</li>
                         <li>Primary Contributor to <a href="https://github.com/MollyCache/mollycache" target="_blank">MollyCache</a>, a novel query caching platform in Rust</li>
                         <li>I recently won Gold in a Powerlifting competition</li>
                     </ul>
@@ -66,7 +66,7 @@
                 <div class="education-item">
                     <div class="item-header">
                         <h3>University of Waterloo</h3>
-                        <span class="date">Sep. 2024 - Present</span>
+                        <span class="date">Sep. 2024 - Taking some time to work on fun things</span>
                     </div>
                     <p class="subtitle">Bachelor of Software Engineering</p>
                     
@@ -86,58 +86,49 @@
 
                 <div class="experience-item">
                     <div class="item-header">
-                        <h3>Shopify</h3>
-                        <span class="date">May 2025 – Aug. 2025 & Jan. 2026 – Apr. 2026</span>
+                        <h3>Shopify <span class="role">— Senior Software Engineer</span></h3>
+                        <span class="date">Oct. 2026 – Present</span>
                     </div>
-                    <p class="subtitle">Software Engineering Intern</p>
-                    <ul>
-                        <li>Developed a new controller to aid in bot detection handling over 750k requests / minute, using a multi-layered caching system, out-of-band cache writes, and stale-while-revalidate to maintain a 99.9999% cache hit rate.</li>
-                        <li>Championed a project which optimized memory usage of request serving workers by 700MiB (~40%) tripling worker lifespan allowing the benefits of the JIT and caching to decrease P90 response times by 9%.</li>
-                        <li>Implemented a CI cost saving measure allowing for the selective use of a sidecar with test runners, halving the resources required for 15,000 CI builds a month.</li>
-                        <li>Identified 3 MySQL queries needing forced indexes resulting in a reduction of 5,000 query timeouts per day.</li>
-                        <li>Developed a customized AI agent workflow to address over 800 SQL issues involving 3,500 unit and integration tests, allowing the project to be finished 2 months ahead of schedule.</li>
-                        <li>Responded to 17 on-call incidents as primary; identified the root cause in a worst level incident.</li>
-                    </ul>
                 </div>
 
                 <div class="experience-item">
                     <div class="item-header">
-                        <h3>Dares Consulting</h3>
+                        <h3>Shopify <span class="role">— Software Engineer</span></h3>
+                        <span class="date">May 2026 – Oct. 2026</span>
+                    </div>
+                </div>
+
+                <div class="experience-item">
+                    <div class="item-header">
+                        <h3>Shopify <span class="role">— Software Engineering Intern · Co-op</span></h3>
+                        <span class="date">May 2025 – Aug. 2025 & Jan. 2026 – May 2026</span>
+                    </div>
+                </div>
+
+                <div class="experience-item">
+                    <div class="item-header">
+                        <h3>Dares Consulting <span class="role">— Owner</span></h3>
                         <span class="date">Nov. 2024 – Jan. 2026</span>
                     </div>
-                    <p class="subtitle">Owner</p>
-                    <ul>
-                        <li>Built a frontend for a tourism web application, delivering a $2,800 project in 65 hours using React/TypeScript.</li>
-                        <li>Delivered client management and planning for a $2,500 website development project in 25 hours.</li>
-                        <li>Implemented responsive mobile and desktop layouts using React hooks to fetch data from Django/Postgres.</li>
-                    </ul>
                 </div>
 
                 <div class="experience-item">
                     <div class="item-header">
-                        <h3>Cube Sandbox Innovation Space</h3>
+                        <h3>Cube Sandbox Innovation Space <span class="role">— Program Assistant</span></h3>
                         <span class="date">Jul. 2021 – Aug. 2024</span>
                     </div>
-                    <p class="subtitle">Program Assistant</p>
-                    <ul>
-                        <li>Developed a web application using React, Python, Flask, and SQL to manage inventory, user, and sales data.</li>
-                        <li>Built localized content pages for a bilingual customer facing website using Material UI and i18next.</li>
-                        <li>Developed and led interactive presentations covering programming, electronics, 3D printing, digital art, and entrepreneurship to ~1,000 people.</li>
-                        <li>Led 6 weeks of robotics camps, teaching ~50 kids (ages 10-14) coding and 3D CAD skills.</li>
-                    </ul>
                 </div>
-            </section>
 
-            <!-- Projects Section -->
-            <section id="projects" class="content-section">
+                <p>Add me on <a href="https://www.linkedin.com/in/fletcher-dares/" target="_blank">LinkedIn</a> if you want to know more.</p>
+
                 <h2>Projects</h2>
 
                 <div class="project-item">
                     <div class="item-header">
                         <h3>
-                            <a href="https://github.com/mollycache/mollycache" target="_blank">MollyCache</a>
+                            <a href="https://github.com/mollycache/mollycache" target="_blank">github.com/mollycache/mollycache</a>
                         </h3>
-                        <span class="date">Aug. 2025 – Present</span>
+                        <span class="date">Aug. 2025 – Dec. 2025</span>
                     </div>
                     <ul>
                         <li>Built a zero-dependency, performance-oriented SQL interpreter and database engine in Rust to serve as the backend for a novel query caching platform.</li>
@@ -145,16 +136,6 @@
                     </ul>
                 </div>
 
-                <div class="project-item">
-                    <div class="item-header">
-                        <h3>Inventory Management System</h3>
-                        <span class="date">Sep. 2021 – Aug. 2024</span>
-                    </div>
-                    <ul>
-                        <li>Developed a comprehensive web application using React, Python, Flask, and SQL for managing inventory, users, and sales data at NSCC Cube Makerspace.</li>
-                        <li>Built a partial blog function, login system, and content pages with technical design documentation.</li>
-                    </ul>
-                </div>
             </section>
 
             <!-- Contact Section -->
@@ -172,7 +153,13 @@
                         <h3>GitHub</h3>
                         <p><a href="https://github.com/FletcherDares" target="_blank">github.com/FletcherDares</a></p>
                     </div>
+
+                    <div class="contact-item">
+                        <h3>LinkedIn</h3>
+                        <p><a href="https://www.linkedin.com/in/fletcher-dares/" target="_blank">linkedin.com/in/fletcher-dares</a></p>
+                    </div>
                 </div>
+
             </section>
         </main>
     </div>
